@@ -1,20 +1,20 @@
 {
-  "name": "openclaw",
-  "version": "2026.2.16",
-  "description": "Multi-channel AI gateway with extensible messaging integrations",
-  "keywords": [],
-  "homepage": "https://github.com/openclaw/openclaw#readme",
+  "name": "eagleclaw",
+  "version": "2026.2.16-eagle.1",
+  "description": "Sovereign AI gateway for the Eagle family - Multi-channel AI with extensible messaging integrations",
+  "keywords": ["eagle", "ai", "gateway", "sovereign", "family-office"],
+  "homepage": "https://github.com/1337mofo/EagleClaw#readme",
   "bugs": {
-    "url": "https://github.com/openclaw/openclaw/issues"
+    "url": "https://github.com/1337mofo/EagleClaw/issues"
   },
   "license": "MIT",
-  "author": "",
+  "author": "Steve Eagle",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/openclaw/openclaw.git"
+    "url": "git+https://github.com/1337mofo/EagleClaw.git"
   },
   "bin": {
-    "openclaw": "openclaw.mjs"
+    "eagleclaw": "openclaw.mjs"
   },
   "directories": {
     "doc": "docs",
